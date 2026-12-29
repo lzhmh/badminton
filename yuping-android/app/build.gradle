@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.courtside.yuping'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.courtside.yuping"
+        minSdk 24
+        targetSdk 34
+        versionCode 121
+        versionName "V1.18"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // 沿用调试签名，下载即装；正式上架时换成自己的 keystore
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+}
